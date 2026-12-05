@@ -1,8 +1,7 @@
-<%= form_tag({ action: 'result' }, remote: true) do %>
-  <% options = options_from_collection_for_select(@books, :publish, :publish,
-                                                  'SBクリエイティブ') %>
-
+<%= form_with url: ajax_result_path do %>
+  <% options = options_from_collection_for_select(@books, :publish, :publish, "SBクリエイティブ") %>
   <%= select_tag(:publish, options) %>
-  <%= submit_tag '検索' %>
+  <%= submit_tag "検索" %>
 <% end %>
+
 <ul id="result"></ul>

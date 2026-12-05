@@ -1,0 +1,14 @@
+tanoshii_ruby:
+  title: たのしいRuby第4版
+  publish: SBクリエイティブ
+  isbn: "9784797372274"
+
+perfect_ruby:
+  title: パーフェクトRuby
+  publish: 技術評論社
+  isbn: "9784774158792"
+
+rails4_app:
+  title: Ruby on Rails 4アプリケーションプログラミング
+  publish: 技術評論社
+  isbn: "9784774164106"
